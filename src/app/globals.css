@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #0B2211;
+  --color-brand-gold: #E6A33C;
+}
+
+.input-field {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  outline: none;
+  color: #111;
+  background: white;
+}
+
+.input-field:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.2);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: transparent;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── Global fixed background layer (set in layout, persists on every page) ── */
+.global-bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-image: url('/images/background-mobile.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  /* subtle darkening so text always remains readable */
+  filter: brightness(0.55);
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .global-bg-layer {
+    background-image: url('/images/background-laptop.png');
+    background-position: center center;
+  }
+}
+
+/* ── Page content sits above the fixed background ── */
+.page-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ── herbal-bg: now just a transparent passthrough (bg handled globally) ── */
+.herbal-bg {
+  min-height: 100vh;
+}
+
+/* ── Buttons ── */
+.btn-gold {
+  background: linear-gradient(135deg, #d4af37, #f0c040, #d4af37);
+  color: #1a2e0a;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.75rem 2.5rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+  transition: all 0.2s;
+  border: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+}
+
+.btn-gold:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-green {
+  background: linear-gradient(135deg, #1a5c1a, #2d8a2d);
+  color: white;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  width: 100%;
+}
+
+.btn-green:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+.btn-green:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ── Price styling ── */
+.price-original {
+  text-decoration: line-through;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.price-discounted {
+  color: #fbbf24;
+  font-weight: 900;
+  font-size: 1.5rem;
+}
+
+.price-savings {
+  color: #4ade80;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
