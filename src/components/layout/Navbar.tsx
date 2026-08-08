@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useState, useEffect, useRef } from 'react';
 import { useAuth } from '../../hooks/useAuth';
 import { Menu, X, User, Info, Phone, FileText, Package, LogOut, ShieldCheck, ScrollText, Home } from 'lucide-react';
+import { PhoneOTPForm } from '../popups/PhoneOTPForm';
 
 const NAV_LINKS = [
   { href: '/',            label: 'Home' },
@@ -117,8 +118,9 @@ export function Navbar() {
                   </button>
                 </>
               ) : (
-                <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                  Register to access your account and orders.
+                <div className="px-4 py-4">
+                  <p className="text-xs text-gray-500 mb-3 text-center">Login or register with your phone</p>
+                  <PhoneOTPForm onSuccess={close} />
                 </div>
               )}
               <hr className="my-1 border-gray-100" />

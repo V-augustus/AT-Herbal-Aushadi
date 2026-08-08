@@ -103,7 +103,7 @@ export default function HowToUsePage() {
         {/* CTA */}
         <Link href="/cart">
           <button className="btn-gold w-full py-4 text-base">
-            Order Now — ₹1,899
+            Order Now — ₹1,499
           </button>
         </Link>
 

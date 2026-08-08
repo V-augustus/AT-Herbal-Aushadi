@@ -28,7 +28,7 @@ interface RazorpayOptions {
 }
 
 const ORIGINAL_PRICE = 2599;
-const DISCOUNTED_PRICE = 1899;
+const DISCOUNTED_PRICE = 1499;
 
 export default function CartPage() {
   const { user, userProfile } = useAuth();

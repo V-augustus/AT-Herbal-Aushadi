@@ -8,7 +8,7 @@ import toast from 'react-hot-toast';
 import { X } from 'lucide-react';
 
 const ORIGINAL_PRICE = 2599;
-const DISCOUNTED_PRICE = 1899;
+const DISCOUNTED_PRICE = 1499;
 
 export function CODModal({ onClose }: { onClose: () => void }) {
   const { userProfile } = useAuth();
@@ -108,10 +108,10 @@ export function CODModal({ onClose }: { onClose: () => void }) {
             <div className="text-xs text-gray-600 font-medium mb-1">Order Summary</div>
             <div className="text-sm text-gray-700">Body Fitness Natural Aushadi</div>
             <div className="flex items-center gap-2 mt-1">
-              <span className="line-through text-gray-400 text-xs">₹{ORIGINAL_PRICE}</span>
+              <span className="line-through text-gray-400 text-xs">MRP ₹{ORIGINAL_PRICE}</span>
               <span className="text-green-700 font-black text-lg">₹{DISCOUNTED_PRICE}</span>
-              <span className="text-green-600 text-xs bg-green-100 px-1.5 py-0.5 rounded-full">
-                Save ₹700
+              <span className="text-green-600 text-xs bg-green-100 px-1.5 py-0.5 rounded-full font-semibold">
+                Save ₹{ORIGINAL_PRICE - DISCOUNTED_PRICE}
               </span>
             </div>
             <div className="text-xs text-gray-500 mt-1">Free delivery | Pan India</div>
@@ -123,7 +123,7 @@ export function CODModal({ onClose }: { onClose: () => void }) {
             className="w-full bg-green-700 text-white font-bold py-3 rounded-xl
                        hover:bg-green-800 transition disabled:opacity-60"
           >
-            {loading ? 'Placing Order...' : '✓ Confirm COD Order — ₹1,899'}
+            {loading ? 'Placing Order...' : '✓ Confirm COD Order — ₹1,499'}
           </button>
 
           <p className="text-xs text-gray-400 text-center">

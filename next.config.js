@@ -8,13 +8,14 @@ const withPWA = require('next-pwa')({
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-  remotePatterns: [
-    {
-      protocol: 'https',
-      hostname: '**', // This wildcard allows all domains, update it later for stricter security
-    },
-  ],
-},
+    unoptimized: true,
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: '**',
+      },
+    ],
+  },
 };
 
 ///module.exports = withPWA(nextConfig);
