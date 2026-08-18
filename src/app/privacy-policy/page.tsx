@@ -94,7 +94,7 @@ export default function PrivacyPolicyPage() {
             <div className="space-y-1 text-gray-400 text-xs">
               <p><span className="text-gray-300 font-medium">Owner Name:</span> Aushadhgiri Treasure Private Limited</p>
               <p><span className="text-gray-300 font-medium">Signatory Name:</span> Gourav Nimawat</p>
-              <p><span className="text-gray-300 font-medium">Contact:</span> +918770368702</p>
+              <p><span className="text-gray-300 font-medium">Contact:</span> +91 8889067965</p>
               <p><span className="text-gray-300 font-medium">Email:</span> aushadhgiritreasure@gmail.com</p>
               <p><span className="text-gray-300 font-medium">Date of Acceptance:</span> 2026-07-02 14:26:34 IST</p>
             </div>

@@ -24,7 +24,7 @@ export interface Lead {
   city?: string;
   state?: string;
   address?: string;
-  leadType: 'registration' | 'whatsapp' | 'cod_request';
+  leadType: 'registration' | 'whatsapp' | 'cod_request' | 'otp_registration';
   source?: string;
   utmSource?: string;
   utmCampaign?: string;

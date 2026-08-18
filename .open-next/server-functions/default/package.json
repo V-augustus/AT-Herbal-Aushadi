@@ -1,0 +1,37 @@
+{
+  "dependencies": {
+    "@hookform/resolvers": "^5.4.0",
+    "clsx": "^2.1.1",
+    "firebase": "^12.14.0",
+    "framer-motion": "^12.40.0",
+    "i18next": "^26.3.0",
+    "lucide-react": "^1.17.0",
+    "next-i18next": "^16.0.7",
+    "next-pwa": "^2.0.2",
+    "razorpay": "^2.9.6",
+    "react-hook-form": "^7.76.1",
+    "react-hot-toast": "^2.6.0",
+    "react-i18next": "^17.0.8",
+    "tailwind-merge": "^3.6.0",
+    "zod": "^4.4.3"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "next lint",
+    "cf:build": "npx @opennextjs/cloudflare build",
+    "cf:deploy": "npx wrangler deploy",
+    "cf:preview": "npx wrangler dev"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "^1.20.1",
+    "@tailwindcss/postcss": "^4.3.0",
+    "autoprefixer": "^10.5.0",
+    "cross-env": "^10.1.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.0",
+    "typescript": "6.0.3",
+    "wrangler": "^4.112.0"
+  }
+}

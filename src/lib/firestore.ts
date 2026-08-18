@@ -11,7 +11,7 @@ import {
   where,
   orderBy,
   serverTimestamp,
-} from 'firebase/firestore';
+} from 'firebase/firestore/lite';
 import { db } from './firebase';
 import { Lead, Order, Review, AffiliateRequest, Coupon, UserProfile } from '../types';
 

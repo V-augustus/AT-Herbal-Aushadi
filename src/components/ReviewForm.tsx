@@ -1,17 +1,15 @@
 'use client';
 // src/components/ReviewForm.tsx
+// Image upload removed — no Firebase Storage needed
 import { useState } from 'react';
 import { useAuth } from '../hooks/useAuth';
 import { submitReview } from '../lib/firestore';
-import { uploadImage } from '../lib/uploadImage';
 import toast from 'react-hot-toast';
 
 export function ReviewForm({ onSubmitted }: { onSubmitted: () => void }) {
   const { user, userProfile } = useAuth();
   const [rating, setRating] = useState(5);
   const [reviewText, setReviewText] = useState('');
-  const [beforeImage, setBeforeImage] = useState<File | null>(null);
-  const [afterImage, setAfterImage] = useState<File | null>(null);
   const [loading, setLoading] = useState(false);
 
   const handleSubmit = async () => {
@@ -25,27 +23,16 @@ export function ReviewForm({ onSubmitted }: { onSubmitted: () => void }) {
     }
     setLoading(true);
     try {
-      const beforeUrl = beforeImage
-        ? await uploadImage(beforeImage, 'reviews/before')
-        : undefined;
-      const afterUrl = afterImage
-        ? await uploadImage(afterImage, 'reviews/after')
-        : undefined;
-
       await submitReview({
         userId: user.uid,
         userName: userProfile.name,
         rating,
         reviewText,
-        beforeImageUrl: beforeUrl,
-        afterImageUrl: afterUrl,
       });
 
-      toast.success('Review submitted! It will appear after admin approval.');
+      toast.success('Review submitted! Thank you for your feedback.');
       setReviewText('');
       setRating(5);
-      setBeforeImage(null);
-      setAfterImage(null);
       onSubmitted();
     } catch {
       toast.error('Failed to submit. Please try again.');
@@ -87,49 +74,6 @@ export function ReviewForm({ onSubmitted }: { onSubmitted: () => void }) {
           className="input-field"
           rows={4}
         />
-      </div>
-
-      {/* Before/After images */}
-      <div>
-        <p className="text-green-300 text-sm mb-2">Before & After Photos (optional)</p>
-        <div className="grid grid-cols-2 gap-3">
-          <div>
-            <p className="text-gray-400 text-xs mb-1">Before Photo</p>
-            <label
-              className="flex flex-col items-center justify-center w-full border-2
-                         border-dashed border-green-800 rounded-xl py-4 text-center
-                         text-green-400 text-xs cursor-pointer hover:border-green-600 transition"
-            >
-              {beforeImage
-                ? <span className="px-2">Uploaded: {beforeImage.name.slice(0, 12)}...</span>
-                : <span>Tap to Upload</span>}
-              <input
-                type="file"
-                accept="image/*"
-                className="hidden"
-                onChange={(e) => setBeforeImage(e.target.files?.[0] || null)}
-              />
-            </label>
-          </div>
-          <div>
-            <p className="text-gray-400 text-xs mb-1">After Photo</p>
-            <label
-              className="flex flex-col items-center justify-center w-full border-2
-                         border-dashed border-green-800 rounded-xl py-4 text-center
-                         text-green-400 text-xs cursor-pointer hover:border-green-600 transition"
-            >
-              {afterImage
-                ? <span className="px-2">Uploaded: {afterImage.name.slice(0, 12)}...</span>
-                : <span>Tap to Upload</span>}
-              <input
-                type="file"
-                accept="image/*"
-                className="hidden"
-                onChange={(e) => setAfterImage(e.target.files?.[0] || null)}
-              />
-            </label>
-          </div>
-        </div>
       </div>
 
       <button

@@ -16,22 +16,34 @@ export function LoginPopup() {
     return () => clearTimeout(timer);
   }, [user, loading]);
 
+  // Handle hiding the bottom navigation bar when login popup is active
+  useEffect(() => {
+    if (show && !user && !loading) {
+      document.body.classList.add('login-popup-active');
+    } else {
+      document.body.classList.remove('login-popup-active');
+    }
+    return () => {
+      document.body.classList.remove('login-popup-active');
+    };
+  }, [show, user, loading]);
+
   if (loading || !show || user) return null;
 
   return (
     // Full-screen overlay — z-[60] covers everything including navbar/bottom bar
     // No X button, no backdrop dismiss — stays until auth completes
+    // flex items-center justifies content in the exact middle of the screen
     <div
-      className="fixed inset-0 z-[60] flex items-end sm:items-center justify-center px-4"
-      style={{ backdropFilter: 'blur(12px)', backgroundColor: 'rgba(0,0,0,0.82)' }}
+      className="fixed inset-0 z-[60] flex items-center justify-center px-4"
+      style={{ backdropFilter: 'blur(12px)', backgroundColor: 'rgba(0,0,0,0.85)' }}
     >
       <div
         className="bg-white w-full max-w-md shadow-2xl relative
-                   rounded-t-3xl sm:rounded-2xl
-                   max-h-[92vh] overflow-y-auto"
+                   rounded-2xl max-h-[90vh] overflow-y-auto"
       >
         {/* Green header */}
-        <div className="bg-gradient-to-r from-green-800 to-green-600 rounded-t-3xl sm:rounded-t-2xl px-6 pt-6 pb-5 text-center">
+        <div className="bg-gradient-to-r from-green-800 to-green-600 rounded-t-2xl px-6 pt-6 pb-5 text-center">
           <Image
             src="/images/logo.jpg"
             alt="Body Fitness Natural"
@@ -43,7 +55,7 @@ export function LoginPopup() {
             🌿 Get Exclusive Offer
           </h2>
           <p className="text-green-200 text-sm mt-1">
-            Verify your number — our team will call you with a special deal
+            Register your details — our team will call you with a special deal
           </p>
         </div>
 

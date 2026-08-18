@@ -2,7 +2,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { getAllOrders } from '../../../lib/firestore';
-import { updateDoc, doc } from 'firebase/firestore';
+import { updateDoc, doc } from 'firebase/firestore/lite';
 import { db } from '../../../lib/firebase';
 import toast from 'react-hot-toast';
 import Link from 'next/link';

@@ -1,5 +1,5 @@
 import { initializeApp, getApps } from 'firebase/app';
-import { getFirestore } from 'firebase/firestore';
+import { getFirestore } from 'firebase/firestore/lite';
 import { getAuth } from 'firebase/auth';
 import { getStorage } from 'firebase/storage';
 
@@ -14,7 +14,9 @@ const firebaseConfig = {
 
 const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApps()[0];
 
-export const db = getFirestore(app);
-export const auth = getAuth(app);
-export const storage = getStorage(app);
+// Export real instances on the client, and undefined on the server to prevent EvalError/startup crash
+export const db = typeof window !== 'undefined' ? getFirestore(app) : undefined as any;
+export const auth = typeof window !== 'undefined' ? getAuth(app) : undefined as any;
+export const storage = typeof window !== 'undefined' ? getStorage(app) : undefined as any;
+
 export default app;

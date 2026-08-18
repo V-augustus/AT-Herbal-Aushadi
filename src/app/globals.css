@@ -129,4 +129,11 @@ body {
   color: #4ade80;
   font-size: 0.75rem;
   font-weight: 600;
-}
+}
+
+/* Hide bottom bar and floating call button when login popup is active */
+body.login-popup-active .fixed.bottom-0,
+body.login-popup-active .fixed.bottom-20 {
+  display: none !important;
+}
+
