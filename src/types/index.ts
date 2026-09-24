@@ -29,6 +29,7 @@ export interface Lead {
   utmSource?: string;
   utmCampaign?: string;
   contacted: boolean;
+  problem?: string;
   notes?: string;
   createdAt: Date;
 }

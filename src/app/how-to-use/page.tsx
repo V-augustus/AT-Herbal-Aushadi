@@ -5,20 +5,20 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'How to Use | Body Fitness Natural Aushadi',
   description:
-    'Take 1 spoon twice daily — once in the morning and once in the evening after meals with warm milk. Best results in 90 days.',
+    'Take 1 spoon twice daily — once in the morning and once in the evening after meals with water. Best results in 90 days.',
 };
 
 const steps = [
   {
     step: 1,
     title: 'Morning Dose',
-    desc: 'Take 1 spoon after breakfast with warm milk.',
+    desc: 'Take 1 spoon after breakfast with water.',
     time: 'After Breakfast',
   },
   {
     step: 2,
     title: 'Evening Dose',
-    desc: 'Take 1 spoon after dinner with warm milk.',
+    desc: 'Take 1 spoon after dinner with water.',
     time: 'After Dinner',
   },
   {
@@ -52,7 +52,7 @@ export default function HowToUsePage() {
           <p className="text-green-400 text-sm mt-1">Simple steps for the best results</p>
           <div className="mt-3 inline-block bg-yellow-900/40 border border-yellow-600/30
                            rounded-full px-4 py-1.5 text-yellow-400 text-xs font-medium">
-            1 Spoon Twice Daily with Warm Milk
+            1 Spoon Twice Daily with water
           </div>
         </div>
 
@@ -103,7 +103,7 @@ export default function HowToUsePage() {
         {/* CTA */}
         <Link href="/cart">
           <button className="btn-gold w-full py-4 text-base">
-            Order Now — ₹1,499
+            Order Now — ₹1,199
           </button>
         </Link>
 

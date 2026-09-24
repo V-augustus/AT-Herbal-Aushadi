@@ -8,7 +8,7 @@ import toast from 'react-hot-toast';
 import { X } from 'lucide-react';
 
 const ORIGINAL_PRICE = 2599;
-const DISCOUNTED_PRICE = 1499;
+const DISCOUNTED_PRICE = 1599;
 
 export function CODModal({ onClose }: { onClose: () => void }) {
   const { userProfile } = useAuth();
@@ -123,7 +123,7 @@ export function CODModal({ onClose }: { onClose: () => void }) {
             className="w-full bg-green-700 text-white font-bold py-3 rounded-xl
                        hover:bg-green-800 transition disabled:opacity-60"
           >
-            {loading ? 'Placing Order...' : '✓ Confirm COD Order — ₹1,499'}
+            {loading ? 'Placing Order...' : '✓ Confirm COD Order — ₹1,599'}
           </button>
 
           <p className="text-xs text-gray-400 text-center">

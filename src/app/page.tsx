@@ -40,8 +40,8 @@ const SAMPLE_REVIEWS = [
 ];
 
 const steps = [
-  { step: 1, title: 'Morning Dose',    desc: 'Take 1 spoon after breakfast with warm milk.',                                             time: 'After Breakfast' },
-  { step: 2, title: 'Evening Dose',    desc: 'Take 1 spoon after dinner with warm milk.',                                               time: 'After Dinner' },
+  { step: 1, title: 'Morning Dose',    desc: 'Take 1 spoon after breakfast with warm water or milk.',                                        time: 'After Breakfast' },
+  { step: 2, title: 'Evening Dose',    desc: 'Take 1 spoon after dinner with warm water or milk.',                                          time: 'After Dinner' },
   { step: 3, title: 'Follow a Diet',   desc: 'Maintain a healthy diet and avoid junk food, oily meals and sugary drinks for best results.', time: 'Daily' },
   { step: 4, title: 'Stay Active',     desc: 'Light exercise like a 30-min walk daily helps speed up results significantly.',           time: 'Daily' },
   { step: 5, title: 'Complete 90 Days',desc: 'Use consistently for the full 90-day course without any gaps for best results.',          time: '90 Days Course' },
@@ -128,7 +128,7 @@ export default function HomePage() {
                 100% HERBAL | NO ADDED CHEMICALS | NATURAL CARE
               </div>
               <Link href="/cart">
-                <button className="btn-gold mt-3 px-10 py-3">ORDER NOW — ₹1,499</button>
+                <button className="btn-gold mt-3 px-10 py-3">ORDER NOW — ₹1,199</button>
               </Link>
             </div>
           </div>
@@ -173,7 +173,7 @@ export default function HomePage() {
               </div>
             </div>
             <Link href="/cart">
-              <button className="btn-gold w-full py-3">ORDER NOW — ₹1,499</button>
+              <button className="btn-gold w-full py-3">ORDER NOW — ₹1,199</button>
             </Link>
           </div>
         </section>
@@ -212,7 +212,7 @@ export default function HomePage() {
               <p className="text-green-400 text-sm mt-1">Simple steps for the best results</p>
               <div className="mt-3 inline-block bg-yellow-900/40 border border-yellow-600/30
                                rounded-full px-4 py-1.5 text-yellow-400 text-xs font-medium">
-                1 Spoon Twice Daily with Warm Milk
+                1 Spoon Twice Daily with Water or Milk
               </div>
             </div>
             <div className="space-y-3 mb-6">
@@ -249,7 +249,7 @@ export default function HomePage() {
               </ul>
             </div>
             <Link href="/cart">
-              <button className="btn-gold w-full py-4 text-base">Order Now — ₹1,499</button>
+              <button className="btn-gold w-full py-4 text-base">Order Now — ₹1,199</button>
             </Link>
             <p className="text-center text-green-400 text-xs mt-3">
               Free shipping | Pan India delivery | COD available

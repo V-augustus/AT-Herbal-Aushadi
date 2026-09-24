@@ -13,13 +13,26 @@ import toast from 'react-hot-toast';
 export function PhoneOTPForm({ onSuccess }: { onSuccess: () => void }) {
   const [name, setName]   = useState('');
   const [phone, setPhone] = useState('');
+  const [age, setAge] = useState('');
   const [city, setCity]   = useState('');
+  const [problem, setProblem] = useState('');
   const [loading, setLoading] = useState(false);
 
+  const isValidPhone = (num: string): boolean => {
+    if (num.length !== 10) return false;
+    // Indian mobiles must start with 6, 7, 8, or 9
+    if (!/^[6-9]/.test(num)) return false;
+    // Block all-same-digit numbers (e.g. 9999999999, 8888888888)
+    if (/^(\d)\1{9}$/.test(num)) return false;
+    // Block common fake sequences
+    if (['1234567890', '0987654321', '1111111111', '0000000000'].includes(num)) return false;
+    return true;
+  };
+
   const handleSubmit = async () => {
-    if (!name.trim())      { toast.error('Please enter your name'); return; }
-    if (phone.length !== 10) { toast.error('Enter a valid 10-digit number'); return; }
-    if (!city.trim())      { toast.error('Please enter your city'); return; }
+    if (!name.trim())        { toast.error('Please enter your name'); return; }
+    if (!isValidPhone(phone)) { toast.error('Enter a valid 10-digit Indian mobile number'); return; }
+    if (!city.trim())        { toast.error('Please enter your city'); return; }
 
     setLoading(true);
     const email    = `${phone}@atherbal.com`;
@@ -35,7 +48,9 @@ export function PhoneOTPForm({ onSuccess }: { onSuccess: () => void }) {
         uid,
         name,
         phone,
+        age,
         city,
+        problem,
         email: '',
         leadType: 'registration',
         source: 'login_popup',

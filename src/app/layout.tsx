@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   keywords:
     'herbal weight loss, ayurvedic aushadi, body fitness natural, weight loss powder india, 100% herbal supplement, pet kam karna, ayurvedic medicine weight loss',
   openGraph: {
-    title: 'Body Fitness Natural | 18+ Ayurvedic Herbs | ₹1499',
+    title: 'Body Fitness Natural | 18+ Ayurvedic Herbs | ₹1199',
     description:
       'Transform your body naturally. Made with 18+ Ayurvedic herbs. No chemicals. Pan India shipping.',
     images: ['/images/home.jpg'],
@@ -37,7 +37,7 @@ const structuredData = {
   offers: {
     '@type': 'Offer',
     priceCurrency: 'INR',
-    price: '1499',
+    price: '1199',
     availability: 'https://schema.org/InStock',
     seller: { '@type': 'Organization', name: 'Body Fitness Natural' },
   },

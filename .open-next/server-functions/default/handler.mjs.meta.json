@@ -3654,7 +3654,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/node_modules/next/dist/server/load-manifest.external.js": {
-      "bytes": 168710,
+      "bytes": 168712,
       "imports": [
         {
           "path": "path",
@@ -4246,7 +4246,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/chunks/317.js": {
-      "bytes": 25833,
+      "bytes": 26297,
       "imports": [],
       "format": "cjs"
     },
@@ -5338,7 +5338,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/how-to-use/page.js": {
-      "bytes": 29136,
+      "bytes": 29120,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -6248,7 +6248,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/app/page.js": {
-      "bytes": 36654,
+      "bytes": 36676,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/shared/lib/router/utils/app-paths.js",
@@ -9240,7 +9240,7 @@
           "bytesInOutput": 556
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/load-manifest.external.js": {
-          "bytesInOutput": 148203
+          "bytesInOutput": 148205
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/app-render/action-async-storage-instance.js": {
           "bytesInOutput": 501
@@ -9312,7 +9312,7 @@
           "bytesInOutput": 181194
         },
         ".open-next/server-functions/default/.next/server/chunks/317.js": {
-          "bytesInOutput": 26122
+          "bytesInOutput": 26578
         },
         ".open-next/server-functions/default/.next/server/chunks/319.js": {
           "bytesInOutput": 384919
@@ -9363,7 +9363,7 @@
           "bytesInOutput": 22413
         },
         ".open-next/server-functions/default/.next/server/app/how-to-use/page.js": {
-          "bytesInOutput": 29187
+          "bytesInOutput": 29171
         },
         ".open-next/server-functions/default/.next/server/app/affiliate/page.js": {
           "bytesInOutput": 57613
@@ -9393,7 +9393,7 @@
           "bytesInOutput": 31508
         },
         ".open-next/server-functions/default/.next/server/app/page.js": {
-          "bytesInOutput": 36701
+          "bytesInOutput": 36723
         },
         ".open-next/server-functions/default/node_modules/next/dist/server/require.js": {
           "bytesInOutput": 4784
@@ -9546,7 +9546,7 @@
           "bytesInOutput": 66284
         }
       },
-      "bytes": 4026663
+      "bytes": 4027127
     }
   }
 }

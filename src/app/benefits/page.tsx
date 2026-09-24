@@ -65,7 +65,7 @@ export default function BenefitsPage() {
             100% HERBAL | NO ADDED CHEMICALS | NATURAL CARE
           </div>
           <Link href="/cart">
-            <button className="btn-gold mt-3 px-10 py-3">ORDER NOW — ₹1,899</button>
+            <button className="btn-gold mt-3 px-10 py-3">ORDER NOW — ₹1,199</button>
           </Link>
         </div>
       </div>

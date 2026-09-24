@@ -102,7 +102,7 @@ export default function IngredientsPage() {
         </div>
 
         <Link href="/cart">
-          <button className="btn-gold w-full py-3">ORDER NOW — ₹1,499</button>
+          <button className="btn-gold w-full py-3">ORDER NOW — ₹1,199</button>
         </Link>
       </div>
     </div>
